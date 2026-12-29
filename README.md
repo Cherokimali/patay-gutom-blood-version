@@ -1,0 +1,1 @@
+# patay-gutom-blood-version
